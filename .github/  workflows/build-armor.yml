@@ -33,3 +33,4 @@ jobs:
         with:
           name: armorhp-jar
           path: armorhp/build/libs/armorhp-1.0.0.jar
+          
